@@ -130,6 +130,8 @@ export default function tambalExtension(pi: ExtensionApi): void {
         logPath,
       );
     }
+    // OMP applies a revision returned here; Pi applies the in-place mutation above.
+    return applied.length > 0 ? { input: call.args } : undefined;
   });
 
   pi.on("tool_result", (raw) => {

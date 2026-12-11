@@ -1,0 +1,43 @@
+{
+  "name": "tambal",
+  "version": "0.1.0",
+  "description": "Adaptive harness mitigation (SCHEMA + RECOVER) for quantized small models running in OMP and Pi.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Kevin Anugerah Faza",
+  "homepage": "https://soc01.tailb755ae.ts.net/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HeavenlySpectre/tambal.git"
+  },
+  "keywords": [
+    "pi-package",
+    "omp-plugin",
+    "tool-use",
+    "harness",
+    "quantization"
+  ],
+  "files": [
+    "src",
+    "extensions",
+    ".omp-plugin",
+    "README.md",
+    "LICENSE"
+  ],
+  "omp": {
+    "extensions": [
+      "./extensions/tambal.ts"
+    ]
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/tambal.ts"
+    ]
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}

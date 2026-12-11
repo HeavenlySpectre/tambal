@@ -1,0 +1,4 @@
+node_modules/
+.tambal/
+*.log
+.DS_Store

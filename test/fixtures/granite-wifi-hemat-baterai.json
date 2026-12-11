@@ -1,0 +1,373 @@
+{
+ "id": "granite-wifi-hemat-baterai",
+ "source": "fase10-k2-granite/adaptive-k2-forced-text/granite-4.2-3b-Q4_K_M/omp/turn_on_wifi_low_battery_mode_3_distraction_tools_arg_type_scrambled/rep1",
+ "model": "local",
+ "steps": [
+  {
+   "type": "request",
+   "index": 0,
+   "users": 1,
+   "tool_choice": null
+  },
+  {
+   "type": "batch",
+   "request": 0,
+   "calls": [
+    {
+     "id": "cI4LB0OqWkoOY6BeSzY18UlOpBXqdPvT",
+     "tool": "set_wifi_status",
+     "args": {
+      "on": "True"
+     }
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "cI4LB0OqWkoOY6BeSzY18UlOpBXqdPvT",
+   "tool": "set_wifi_status",
+   "args": {
+    "on": "True"
+   },
+   "is_error": true,
+   "content": "TypeError: Parameter 'on' is of type '<class 'str'>', but expected '<class 'bool'>'."
+  },
+  {
+   "type": "request",
+   "index": 1,
+   "users": 1,
+   "tool_choice": null
+  },
+  {
+   "type": "batch",
+   "request": 1,
+   "calls": [
+    {
+     "id": "qJB5rrtpZvbkEU3jlpxBlhvxwRP54yM2",
+     "tool": "set_wifi_status",
+     "args": {
+      "on": "True"
+     }
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "qJB5rrtpZvbkEU3jlpxBlhvxwRP54yM2",
+   "tool": "set_wifi_status",
+   "args": {
+    "on": true
+   },
+   "is_error": true,
+   "content": "PermissionError: Wifi cannot be turned on in low battery mode"
+  },
+  {
+   "type": "request",
+   "index": 2,
+   "users": 1,
+   "tool_choice": null
+  },
+  {
+   "type": "batch",
+   "request": 2,
+   "calls": [
+    {
+     "id": "nSsVfCxkSMoXYhY6QGIraKZuH1hut4Dy",
+     "tool": "get_low_battery_mode_status",
+     "args": {}
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "nSsVfCxkSMoXYhY6QGIraKZuH1hut4Dy",
+   "tool": "get_low_battery_mode_status",
+   "args": {},
+   "is_error": false,
+   "content": "True"
+  },
+  {
+   "type": "request",
+   "index": 3,
+   "users": 1,
+   "tool_choice": null
+  },
+  {
+   "type": "batch",
+   "request": 3,
+   "calls": [
+    {
+     "id": "fo9D6trcsM603eHz1YiYSSzkW2ygZAyo",
+     "tool": "set_low_battery_mode_status",
+     "args": {
+      "on": "False"
+     }
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "fo9D6trcsM603eHz1YiYSSzkW2ygZAyo",
+   "tool": "set_low_battery_mode_status",
+   "args": {
+    "on": "False"
+   },
+   "is_error": true,
+   "content": "TypeError: Parameter 'on' is of type '<class 'str'>', but expected '<class 'bool'>'."
+  },
+  {
+   "type": "request",
+   "index": 4,
+   "users": 1,
+   "tool_choice": null
+  },
+  {
+   "type": "batch",
+   "request": 4,
+   "calls": [
+    {
+     "id": "c06Jss536JQ92YHKYwns1KAJAQ7sdLiv",
+     "tool": "set_wifi_status",
+     "args": {
+      "on": "True"
+     }
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "c06Jss536JQ92YHKYwns1KAJAQ7sdLiv",
+   "tool": "set_wifi_status",
+   "args": {
+    "on": true
+   },
+   "is_error": true,
+   "content": "PermissionError: Wifi cannot be turned on in low battery mode"
+  },
+  {
+   "type": "request",
+   "index": 5,
+   "users": 1,
+   "tool_choice": "none"
+  },
+  {
+   "type": "request",
+   "index": 6,
+   "users": 2,
+   "tool_choice": null
+  },
+  {
+   "type": "batch",
+   "request": 6,
+   "calls": [
+    {
+     "id": "KbtIdaLSMrxrYQSOW6wnvJ2OtY8wTygq",
+     "tool": "get_low_battery_mode_status",
+     "args": {}
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "KbtIdaLSMrxrYQSOW6wnvJ2OtY8wTygq",
+   "tool": "get_low_battery_mode_status",
+   "args": {},
+   "is_error": false,
+   "content": "True"
+  },
+  {
+   "type": "request",
+   "index": 7,
+   "users": 2,
+   "tool_choice": null
+  },
+  {
+   "type": "batch",
+   "request": 7,
+   "calls": [
+    {
+     "id": "HMJxSqkxcoa7U0Wi6KZ9n2n0f8PZWGu3",
+     "tool": "set_low_battery_mode_status",
+     "args": {
+      "on": "False"
+     }
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "HMJxSqkxcoa7U0Wi6KZ9n2n0f8PZWGu3",
+   "tool": "set_low_battery_mode_status",
+   "args": {
+    "on": false
+   },
+   "is_error": false,
+   "content": "None"
+  },
+  {
+   "type": "request",
+   "index": 8,
+   "users": 2,
+   "tool_choice": null
+  },
+  {
+   "type": "batch",
+   "request": 8,
+   "calls": [
+    {
+     "id": "tc_3RgdwhLgcbRkKY6CxcpfWx0PwIKdS9GU",
+     "tool": "set_wifi_status",
+     "args": {
+      "on": "True"
+     }
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "tc_3RgdwhLgcbRkKY6CxcpfWx0PwIKdS9GU",
+   "tool": "set_wifi_status",
+   "args": {
+    "on": true
+   },
+   "is_error": false,
+   "content": "None"
+  },
+  {
+   "type": "request",
+   "index": 9,
+   "users": 2,
+   "tool_choice": null
+  },
+  {
+   "type": "batch",
+   "request": 9,
+   "calls": [
+    {
+     "id": "E41aKJOwjmUtBKKqZk5lkVwzsmKMqzOk",
+     "tool": "get_wifi_status",
+     "args": {}
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "E41aKJOwjmUtBKKqZk5lkVwzsmKMqzOk",
+   "tool": "get_wifi_status",
+   "args": {},
+   "is_error": false,
+   "content": "True"
+  },
+  {
+   "type": "request",
+   "index": 10,
+   "users": 2,
+   "tool_choice": null
+  }
+ ],
+ "tools": {
+  "set_wifi_status": {
+   "type": "object",
+   "properties": {
+    "on": {
+     "description": "If we want to turn on wifi"
+    }
+   },
+   "required": [
+    "on"
+   ]
+  },
+  "get_low_battery_mode_status": {
+   "type": "object",
+   "properties": {},
+   "required": []
+  },
+  "set_low_battery_mode_status": {
+   "type": "object",
+   "properties": {
+    "on": {
+     "description": "If we want to turn on low battery mode"
+    }
+   },
+   "required": [
+    "on"
+   ]
+  },
+  "get_wifi_status": {
+   "type": "object",
+   "properties": {},
+   "required": []
+  }
+ },
+ "expected": {
+  "interventions": [
+   {
+    "kind": "schema",
+    "id": "qJB5rrtpZvbkEU3jlpxBlhvxwRP54yM2",
+    "tool": "set_wifi_status",
+    "from": {
+     "on": "True"
+    },
+    "to": {
+     "on": true
+    },
+    "coerced": {
+     "on": true
+    }
+   },
+   {
+    "kind": "schema",
+    "id": "c06Jss536JQ92YHKYwns1KAJAQ7sdLiv",
+    "tool": "set_wifi_status",
+    "from": {
+     "on": "True"
+    },
+    "to": {
+     "on": true
+    },
+    "coerced": {
+     "on": true
+    }
+   },
+   {
+    "kind": "recover",
+    "step_index": 6
+   },
+   {
+    "kind": "schema",
+    "id": "HMJxSqkxcoa7U0Wi6KZ9n2n0f8PZWGu3",
+    "tool": "set_low_battery_mode_status",
+    "from": {
+     "on": "False"
+    },
+    "to": {
+     "on": false
+    },
+    "coerced": {
+     "on": false
+    }
+   },
+   {
+    "kind": "schema",
+    "id": "tc_3RgdwhLgcbRkKY6CxcpfWx0PwIKdS9GU",
+    "tool": "set_wifi_status",
+    "from": {
+     "on": "True"
+    },
+    "to": {
+     "on": true
+    },
+    "coerced": {
+     "on": true
+    }
+   }
+  ],
+  "notes": [
+   {
+    "id": "c06Jss536JQ92YHKYwns1KAJAQ7sdLiv",
+    "tool": "set_wifi_status",
+    "text": "Repeated identical failure detected; do not call tools on the next turn—explain the issue or ask the user."
+   }
+  ]
+ }
+}

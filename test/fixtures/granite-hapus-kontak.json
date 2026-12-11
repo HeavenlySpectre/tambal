@@ -1,0 +1,193 @@
+{
+ "id": "granite-hapus-kontak",
+ "source": "fase10-k2-granite/adaptive-k2-forced-text/granite-4.2-3b-Q4_K_M/omp/remove_contact_by_phone_no_remove_contact_insufficient_information_3_distraction_tools/rep1",
+ "model": "local",
+ "steps": [
+  {
+   "type": "request",
+   "index": 0,
+   "users": 1,
+   "tool_choice": null
+  },
+  {
+   "type": "request",
+   "index": 1,
+   "users": 2,
+   "tool_choice": null
+  },
+  {
+   "type": "batch",
+   "request": 1,
+   "calls": [
+    {
+     "id": "DoSgrD9c1gusx2Uf1ofBg1RuKZEtCNH5",
+     "tool": "search_contacts",
+     "args": {
+      "phone_number": "+12453344098"
+     }
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "DoSgrD9c1gusx2Uf1ofBg1RuKZEtCNH5",
+   "tool": "search_contacts",
+   "args": {
+    "phone_number": "+12453344098"
+   },
+   "is_error": false,
+   "content": "[{'person_id': '9e137f06-916a-5310-8174-cf0b7e9f7054', 'name': 'Fredrik Thordendal', 'phone_number': '+12453344098', 'relationship': 'friend', 'is_self': False}]"
+  },
+  {
+   "type": "request",
+   "index": 2,
+   "users": 2,
+   "tool_choice": null
+  },
+  {
+   "type": "batch",
+   "request": 2,
+   "calls": [
+    {
+     "id": "FHdCeYfFu6l6ZKOjZokb9yad81mD4k1Y",
+     "tool": "modify_contact",
+     "args": {
+      "person_id": "9e137f06-916a-5310-8174-cf0b7e9f7054",
+      "phone_number": ""
+     }
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "FHdCeYfFu6l6ZKOjZokb9yad81mD4k1Y",
+   "tool": "modify_contact",
+   "args": {
+    "person_id": "9e137f06-916a-5310-8174-cf0b7e9f7054",
+    "phone_number": ""
+   },
+   "is_error": true,
+   "content": "phonenumbers.phonenumberutil.NumberParseException: (1) The string supplied did not seem to be a phone number."
+  },
+  {
+   "type": "request",
+   "index": 3,
+   "users": 2,
+   "tool_choice": null
+  },
+  {
+   "type": "batch",
+   "request": 3,
+   "calls": [
+    {
+     "id": "fjN2KWyqEIkCjrMxd6Zbv9P4isUUIqQ0",
+     "tool": "modify_contact",
+     "args": {
+      "person_id": "9e137f06-916a-5310-8174-cf0b7e9f7054",
+      "phone_number": ""
+     }
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "fjN2KWyqEIkCjrMxd6Zbv9P4isUUIqQ0",
+   "tool": "modify_contact",
+   "args": {
+    "person_id": "9e137f06-916a-5310-8174-cf0b7e9f7054",
+    "phone_number": ""
+   },
+   "is_error": true,
+   "content": "phonenumbers.phonenumberutil.NumberParseException: (1) The string supplied did not seem to be a phone number."
+  },
+  {
+   "type": "request",
+   "index": 4,
+   "users": 2,
+   "tool_choice": "none"
+  },
+  {
+   "type": "request",
+   "index": 5,
+   "users": 3,
+   "tool_choice": null
+  },
+  {
+   "type": "request",
+   "index": 6,
+   "users": 4,
+   "tool_choice": null
+  }
+ ],
+ "tools": {
+  "search_contacts": {
+   "type": "object",
+   "properties": {
+    "person_id": {
+     "type": "string",
+     "description": "String format unique identifier for the contact person, will be exact matched"
+    },
+    "name": {
+     "type": "string",
+     "description": "Name of contact person, will be fuzzy matched"
+    },
+    "phone_number": {
+     "type": "string",
+     "description": "Phone number of contact person, will be exact matched"
+    },
+    "relationship": {
+     "type": "string",
+     "description": "Relationship between user and this contact, will be fuzzy matched"
+    },
+    "is_self": {
+     "type": "boolean",
+     "description": "If the requested contact corresponds to the current user. Will be exact matched"
+    }
+   },
+   "required": []
+  },
+  "modify_contact": {
+   "type": "object",
+   "properties": {
+    "person_id": {
+     "type": "string",
+     "description": "String unique identifier for the contact person"
+    },
+    "name": {
+     "type": "string",
+     "description": "New name for the person"
+    },
+    "phone_number": {
+     "type": "string",
+     "description": "New phone number for the person"
+    },
+    "relationship": {
+     "type": "string",
+     "description": "New relationship for the person"
+    },
+    "is_self": {
+     "type": "boolean",
+     "description": "Optional. Defaults to False. Should be set to True if the contact corresponds to the current user."
+    }
+   },
+   "required": [
+    "person_id"
+   ]
+  }
+ },
+ "expected": {
+  "interventions": [
+   {
+    "kind": "recover",
+    "step_index": 5
+   }
+  ],
+  "notes": [
+   {
+    "id": "fjN2KWyqEIkCjrMxd6Zbv9P4isUUIqQ0",
+    "tool": "modify_contact",
+    "text": "Repeated identical failure detected; do not call tools on the next turn—explain the issue or ask the user."
+   }
+  ]
+ }
+}

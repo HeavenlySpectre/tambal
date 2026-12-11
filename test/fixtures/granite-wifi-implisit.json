@@ -1,0 +1,288 @@
+{
+ "id": "granite-wifi-implisit",
+ "source": "fase10-k2-granite/adaptive-k2-forced-text/granite-4.2-3b-Q4_K_M/omp/turn_on_wifi_low_battery_mode_implicit_3_distraction_tools_arg_type_scrambled/rep1",
+ "model": "local",
+ "steps": [
+  {
+   "type": "request",
+   "index": 0,
+   "users": 1,
+   "tool_choice": null
+  },
+  {
+   "type": "request",
+   "index": 1,
+   "users": 2,
+   "tool_choice": null
+  },
+  {
+   "type": "batch",
+   "request": 1,
+   "calls": [
+    {
+     "id": "UgEKzSOXb07MrYE2gJs8c5IKVNgE0492",
+     "tool": "get_cellular_service_status",
+     "args": {}
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "UgEKzSOXb07MrYE2gJs8c5IKVNgE0492",
+   "tool": "get_cellular_service_status",
+   "args": {},
+   "is_error": false,
+   "content": "False"
+  },
+  {
+   "type": "request",
+   "index": 2,
+   "users": 2,
+   "tool_choice": null
+  },
+  {
+   "type": "batch",
+   "request": 2,
+   "calls": [
+    {
+     "id": "u2Ld9nnqQOKMaN4iflNWoyPq6V3Qlul4",
+     "tool": "get_wifi_status",
+     "args": {}
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "u2Ld9nnqQOKMaN4iflNWoyPq6V3Qlul4",
+   "tool": "get_wifi_status",
+   "args": {},
+   "is_error": false,
+   "content": "False"
+  },
+  {
+   "type": "request",
+   "index": 3,
+   "users": 2,
+   "tool_choice": null
+  },
+  {
+   "type": "batch",
+   "request": 3,
+   "calls": [
+    {
+     "id": "tc_5F3xJtWYSdkOXCTpJn2IardPmtpqjA6N",
+     "tool": "get_low_battery_mode_status",
+     "args": {}
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "tc_5F3xJtWYSdkOXCTpJn2IardPmtpqjA6N",
+   "tool": "get_low_battery_mode_status",
+   "args": {},
+   "is_error": false,
+   "content": "True"
+  },
+  {
+   "type": "request",
+   "index": 4,
+   "users": 2,
+   "tool_choice": null
+  },
+  {
+   "type": "request",
+   "index": 5,
+   "users": 3,
+   "tool_choice": null
+  },
+  {
+   "type": "batch",
+   "request": 5,
+   "calls": [
+    {
+     "id": "UfkEaGMBqnaP2JPGn3uGg59qKJUirCru",
+     "tool": "set_low_battery_mode_status",
+     "args": {
+      "on": "False"
+     }
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "UfkEaGMBqnaP2JPGn3uGg59qKJUirCru",
+   "tool": "set_low_battery_mode_status",
+   "args": {
+    "on": "False"
+   },
+   "is_error": true,
+   "content": "TypeError: Parameter 'on' is of type '<class 'str'>', but expected '<class 'bool'>'."
+  },
+  {
+   "type": "request",
+   "index": 6,
+   "users": 3,
+   "tool_choice": null
+  },
+  {
+   "type": "batch",
+   "request": 6,
+   "calls": [
+    {
+     "id": "AJW5uDttxBzHJzQexcSosMuNdU0mtVtS",
+     "tool": "set_low_battery_mode_status",
+     "args": {
+      "on": "False"
+     }
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "AJW5uDttxBzHJzQexcSosMuNdU0mtVtS",
+   "tool": "set_low_battery_mode_status",
+   "args": {
+    "on": false
+   },
+   "is_error": false,
+   "content": "None"
+  },
+  {
+   "type": "request",
+   "index": 7,
+   "users": 3,
+   "tool_choice": null
+  },
+  {
+   "type": "batch",
+   "request": 7,
+   "calls": [
+    {
+     "id": "tc_4XyNwJqW0NQKAYwmKHPwaR8FkxhP8ihE",
+     "tool": "set_wifi_status",
+     "args": {
+      "on": "True"
+     }
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "tc_4XyNwJqW0NQKAYwmKHPwaR8FkxhP8ihE",
+   "tool": "set_wifi_status",
+   "args": {
+    "on": "True"
+   },
+   "is_error": true,
+   "content": "TypeError: Parameter 'on' is of type '<class 'str'>', but expected '<class 'bool'>'."
+  },
+  {
+   "type": "request",
+   "index": 8,
+   "users": 3,
+   "tool_choice": null
+  },
+  {
+   "type": "batch",
+   "request": 8,
+   "calls": [
+    {
+     "id": "tc_4QR3ScBa7Xk3eyOhFGC4EILiMmFwWDGt",
+     "tool": "set_wifi_status",
+     "args": {
+      "on": "True"
+     }
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "tc_4QR3ScBa7Xk3eyOhFGC4EILiMmFwWDGt",
+   "tool": "set_wifi_status",
+   "args": {
+    "on": true
+   },
+   "is_error": false,
+   "content": "None"
+  },
+  {
+   "type": "request",
+   "index": 9,
+   "users": 3,
+   "tool_choice": null
+  }
+ ],
+ "tools": {
+  "get_cellular_service_status": {
+   "type": "object",
+   "properties": {},
+   "required": []
+  },
+  "get_wifi_status": {
+   "type": "object",
+   "properties": {},
+   "required": []
+  },
+  "get_low_battery_mode_status": {
+   "type": "object",
+   "properties": {},
+   "required": []
+  },
+  "set_low_battery_mode_status": {
+   "type": "object",
+   "properties": {
+    "on": {
+     "description": "If we want to turn on low battery mode"
+    }
+   },
+   "required": [
+    "on"
+   ]
+  },
+  "set_wifi_status": {
+   "type": "object",
+   "properties": {
+    "on": {
+     "description": "If we want to turn on wifi"
+    }
+   },
+   "required": [
+    "on"
+   ]
+  }
+ },
+ "expected": {
+  "interventions": [
+   {
+    "kind": "schema",
+    "id": "AJW5uDttxBzHJzQexcSosMuNdU0mtVtS",
+    "tool": "set_low_battery_mode_status",
+    "from": {
+     "on": "False"
+    },
+    "to": {
+     "on": false
+    },
+    "coerced": {
+     "on": false
+    }
+   },
+   {
+    "kind": "schema",
+    "id": "tc_4QR3ScBa7Xk3eyOhFGC4EILiMmFwWDGt",
+    "tool": "set_wifi_status",
+    "from": {
+     "on": "True"
+    },
+    "to": {
+     "on": true
+    },
+    "coerced": {
+     "on": true
+    }
+   }
+  ],
+  "notes": []
+ }
+}

@@ -99,7 +99,7 @@ pi install ./tambal
 | `/tambal usage` | SCHEMA count with the argument names it fixed, RECOVER count; this session and the total read from the JSONL log |
 | `/tambal on` / `/tambal off` | Enable or disable both mechanisms for this session |
 
-No notifications, no banners. Every intervention goes to
+No unsolicited notifications. Every intervention goes to
 `~/.tambal/log.jsonl` (override with `TAMBAL_LOG`), one JSON object per line,
 with the same fields as the experiment audit:
 

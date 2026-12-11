@@ -137,6 +137,13 @@ parameter, SCHEMA learns it from the runtime error text
 and applies it to the next call. That is how the scrambled-schema case above
 recovers: the first call is allowed to fail, the second one is fixed.
 
+> **Where SCHEMA matters most.** OMP 18.12.3 and 19.4.11 already coerce
+> arguments that disagree with a *correctly typed* tool schema before any
+> extension sees the call, so on those tools the static table above rarely has
+> work to do. SCHEMA earns its keep when the schema is missing or wrong and the
+> real type only shows up in the runtime error, which is the case the thesis
+> measured (`arg_type_scrambled`). RECOVER does not depend on schemas at all.
+
 ### RECOVER: force one tool-free turn
 
 Two triggers, both counted inside one user turn:

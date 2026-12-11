@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "tambal",
+  "owner": {
+    "name": "Kevin Anugerah Faza"
+  },
+  "metadata": {
+    "description": "Adaptive harness mitigation for quantized small-model tool use",
+    "version": "0.1.0",
+    "pluginRoot": "./"
+  },
+  "plugins": [
+    {
+      "name": "tambal",
+      "description": "SCHEMA fixes tool argument types before execution; RECOVER forces one tool-free turn after repeated identical failures. A 1:1 port of the thesis K2 treatment.",
+      "source": "./",
+      "category": "development",
+      "homepage": "https://github.com/HeavenlySpectre/tambal",
+      "license": "MIT"
+    }
+  ]
+}
